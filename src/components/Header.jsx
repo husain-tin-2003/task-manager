@@ -1,4 +1,4 @@
-import { FaTasks, FaPlus } from 'react-icons/fa';
+import { FaTasks, FaPlus } from "react-icons/fa";
 
 function Header({ onAddTask }) {
   return (
@@ -10,19 +10,18 @@ function Header({ onAddTask }) {
               <FaTasks className="me-2" />
               Task Manager
             </h1>
-            <p className="text-white-50 mb-0 mt-1">Stay organized and productive</p>
+            <p className="text-white-50 mb-0 mt-1">
+              Stay organized and productive
+            </p>
           </div>
-          <button 
-            className="btn btn-light btn-lg shadow"
-            onClick={onAddTask}
-          >
+          <button className="btn btn-light btn-lg shadow" onClick={onAddTask}>
             <FaPlus className="me-2" />
             Add Task
           </button>
         </div>
       </div>
     </header>
-  )
+  );
 }
 
 export default Header;
