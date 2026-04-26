@@ -4,7 +4,7 @@ function Footer() {
       <div className="container">
         <div className="text-center py-3">
           <p className="mb-0 text-muted">
-            &copy; 2024 Task Manager. Built with React, Bootstrap & ❤️
+            &copy; 2024 Task Manager. Built with React & Bootstrap
           </p>
         </div>
       </div>
